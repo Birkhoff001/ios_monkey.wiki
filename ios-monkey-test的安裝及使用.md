@@ -6,5 +6,6 @@ brew install imagemagick
 brew install -HEAD ideviceinstaller
 安装release版：
 gem install smart_monkey  //终端模式直接smart_monkey
+（这个step failed。）
 
 
